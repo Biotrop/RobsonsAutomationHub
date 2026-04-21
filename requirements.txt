@@ -17,7 +17,7 @@ pydantic_core==2.33.2
 pyrsistent==0.20.0
 pyserial==3.5
 python-dateutil==2.9.0.post0
-python-dotenv==1.1.1
+python-dotenv==1.2.2
 pytz==2025.2
 pyusb==1.2.1
 six==1.17.0
